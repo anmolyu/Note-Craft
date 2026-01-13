@@ -21,13 +21,13 @@ function Noteform() {
         <input
           type="text"
           placeholder="Enter title..."
-          className="w-full px-4 py-2 rounded-lg bg-gray-200 text-white placeholder-gray-900 focus:ring-2 focus:ring-blue-500 outline-none"
+          className="w-full px-4 py-2 rounded-lg bg-gray-200 text-black placeholder-gray-900 focus:ring-2 focus:ring-blue-500 outline-none"
           value={note.title}
           onChange={(e) => setNote({ ...note, title: e.target.value })}
         />
         <textarea
           placeholder="Write your note here..."
-          className="w-full px-4 py-2 rounded-lg bg-gray-200 text-white placeholder-gray-900 focus:ring-2 focus:ring-blue-500 outline-none"
+          className="w-full px-4 py-2 rounded-lg bg-gray-200 text-black placeholder-gray-900 focus:ring-2 focus:ring-blue-500 outline-none"
           rows="5"
           value={note.content}
           onChange={(e) => setNote({ ...note, content: e.target.value })}
