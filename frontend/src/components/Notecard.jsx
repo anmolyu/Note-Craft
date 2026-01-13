@@ -14,7 +14,7 @@ function Notecard({note}) {
         setIsEditing(false)
     }
   return (
-     <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-md hover:shadow-lg transition-all p-5 flex flex-col">
+     <div className="bg-blue-700 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-md hover:shadow-lg transition-all p-5 flex flex-col">
       {isEditing ? (
         <>
           {/* Edit Mode */}
